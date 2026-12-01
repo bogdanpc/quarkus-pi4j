@@ -42,7 +42,7 @@ Add the following dependency to your `pom.xml`
 <dependency>
     <groupId>io.github.bogdanpc</groupId>
     <artifactId>quarkus-pi4j</artifactId>
-    <version>0.2.7</version>
+    <version>0.3.0</version>
 </dependency>
 ```
 

@@ -1,15 +1,15 @@
 package com.github.bogdanpc.quarkus.pi4j.runtime;
 
+import jakarta.annotation.Priority;
 import jakarta.enterprise.inject.Disposes;
 import jakarta.enterprise.inject.Produces;
+import jakarta.enterprise.inject.Reserve;
 import jakarta.inject.Singleton;
 
 import org.jboss.logging.Logger;
 
 import com.pi4j.Pi4J;
 import com.pi4j.context.Context;
-
-import io.quarkus.arc.DefaultBean;
 
 @Singleton
 public class ContextConfiguration {
@@ -18,7 +18,8 @@ public class ContextConfiguration {
 
     @Produces
     @Singleton
-    @DefaultBean
+    @Reserve
+    @Priority(0)
     public Context context() {
         try {
             return Pi4J.newAutoContext();

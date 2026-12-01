@@ -6,7 +6,7 @@
     <parent>
         <groupId>com.github.bogdanpc</groupId>
         <artifactId>quarkus-pi4j-parent</artifactId>
-        <version>0.2.7</version>
+        <version>0.3.0</version>
     </parent>
     <artifactId>quarkus-pi4j-deployment</artifactId>
     <name>Quarkus Pi4j - Deployment</name>
@@ -22,7 +22,11 @@
         </dependency>
         <dependency>
             <groupId>io.quarkus</groupId>
-            <artifactId>quarkus-devui-spi</artifactId>
+            <artifactId>quarkus-devui-deployment-spi</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>io.quarkus</groupId>
+            <artifactId>quarkus-devjsonrpc-deployment-spi</artifactId>
         </dependency>
         <dependency>
             <groupId>com.github.bogdanpc</groupId>

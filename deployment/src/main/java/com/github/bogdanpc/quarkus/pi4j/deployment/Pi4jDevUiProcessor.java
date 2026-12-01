@@ -4,7 +4,7 @@ package com.github.bogdanpc.quarkus.pi4j.deployment;
 import com.github.bogdanpc.quarkus.pi4j.devui.Pi4jJsonRpcService;
 import io.quarkus.deployment.IsDevelopment;
 import io.quarkus.deployment.annotations.BuildStep;
-import io.quarkus.devui.spi.JsonRPCProvidersBuildItem;
+import io.quarkus.devjsonrpc.spi.JsonRPCProvidersBuildItem;
 import io.quarkus.devui.spi.page.CardPageBuildItem;
 import io.quarkus.devui.spi.page.Page;
 
